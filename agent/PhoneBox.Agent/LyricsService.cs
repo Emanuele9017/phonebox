@@ -255,7 +255,7 @@ public sealed partial class LyricsService : IDisposable
     internal static string FirstArtist(string artist)
     {
         var a = artist.Trim();
-        var cut = a.IndexOfAny(['/', '、', '&', ';', '；', ',']);
+        var cut = a.IndexOfAny(['/', '、', '&', ';', '；', ',', '—']);
         if (cut > 0) a = a[..cut].Trim();
         return TrailingGroup().Replace(a, "").Trim();
     }
